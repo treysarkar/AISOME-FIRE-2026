@@ -1,6 +1,6 @@
 # AISoMe @ FIRE 2026: Cross-Lingual Climate Stance Detection in Hindi and Bengali
 
-Overview paper of the **Artificial Intelligence on Social Media (AISoMe)** track at **FIRE 2026** (Forum for Information Retrieval Evaluation, December 17–20, 2026, Indian Statistical Institute, Kolkata, India).
+Overview paper of the **Artificial Intelligence on Social Media (AISoMe)** track at **FIRE 2026** (Forum for Information Retrieval Evaluation, December 17-20, 2026, Indian Statistical Institute, Kolkata, India).
 
 This repository releases the evaluation dataset of the track and summarises the task, the evaluation and the official results.
 
